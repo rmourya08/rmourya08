@@ -1,118 +1,114 @@
 
-<!-- ================================================== -->
-<!--                  JAVA HEADER                       -->
-<!-- ================================================== -->
+<!-- ====================================================== -->
+<!--                    HERO SECTION                        -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:000000,50:252525,100:000000&text=public%20static%20void%20main(String%5B%5D%20args)&fontColor=FFFFFF&fontSize=29&fontAlignY=40&desc=%7B%20System.out.println(%22Hello%2C%20GitHub!%22)%3B%20%7D%20%20%7C%7C%20%20while(true)%20%7B%20code()%3B%20learn()%3B%20build()%3B%20repeat()%3B%20%7D&descSize=13&descColor=DDDDDD&descAlignY=68" width="100%" alt="Java code banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:000000,45:171717,100:000000&text=RAHUL&fontColor=FFFFFF&fontSize=80&fontAlignY=38&desc=public%20static%20void%20main(String%5B%5D%20args)&descSize=20&descColor=DDDDDD&descAlignY=65&animation=fadeIn" />
 
-</div>
-
-<!-- ================================================== -->
-<!--                  PROFILE INTRO                     -->
-<!-- ================================================== -->
-
-<table>
-<tr>
-<td width="34%" valign="middle">
-
-# RAHUL
-### `> SOFTWARE ENGINEER`
-
-</td>
-<td width="66%" valign="middle">
-
-### Turning ideas into code,
-### bugs into lessons, and learning into growth.
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/rahul-mourya-0047a3256">
-<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=000000&label=PROFILE+VIEWS" />
-
-</div>
-
----
-
-<!-- ================================================== -->
-<!--              ABOUT ME + TECH STACK                 -->
-<!-- ================================================== -->
-
-<table>
-<tr>
-<td width="37%" valign="top">
-
-<h2>♙ About Me</h2>
-
-I'm a Computer Engineering graduate currently pursuing C-DAC, focused on software development.
-
-I enjoy building applications, working with databases and backend technologies, and strengthening my problem-solving skills.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=%3E+Software+Engineer+in+Progress;%3E+Turning+Ideas+Into+Code;%3E+Learning.+Building.+Debugging.;%3E+One+Commit+At+A+Time." alt="Developer typing animation" />
 
 <br/>
 
-☑ Build and explore real-world applications
+*Turning ideas into code, bugs into lessons, and learning into growth.*
 
-☑ Strengthen problem-solving (DSA)
+<br/>
 
-☑ Learn and work with modern frameworks
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/rahul-mourya-0047a3256">
+<img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
+</a>
+&nbsp;
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=222222&label=PROFILE+VIEWS"/>
 
-☑ Keep improving, one commit at a time
+</div>
+
+<br/>
+
+---
+
+<!-- ====================================================== -->
+<!--                  ABOUT + TECH STACK                    -->
+<!-- ====================================================== -->
+
+<table>
+<tr>
+<td width="42%" valign="top">
+
+<h2>◉ ABOUT ME</h2>
+
+```java
+public class Rahul {
+
+    static String role =
+        "Software Engineer";
+
+    static String mindset =
+        "Always Learning";
+
+    public static void main(String[] args) {
+
+        System.out.println(
+            "Hello, World!"
+        );
+
+        while (true) {
+            learn();
+            build();
+            improve();
+        }
+    }
+}
+```
+
+I'm a Computer Engineering graduate currently pursuing CDAC, focused on software development.
+
+I enjoy understanding how applications work internally, solving problems, and exploring backend technologies.
+
+**My developer mindset**
+
+- Build real-world applications.
+- Understand concepts, not just syntax.
+- Improve problem-solving with DSA.
+- Learn something new every day.
 
 </td>
 
-<td width="63%" valign="top">
+<td width="58%" valign="top">
 
-<h2>▱ Tech Stack</h2>
+<h2>◈ TECH STACK</h2>
 
-<sub>// tools & technologies I work with</sub>
+<sub> // Technologies I work with and explore </sub>
 
 <br/><br/>
 
-**LANGUAGES**
+**01 — PROGRAMMING LANGUAGES**
 
-<img src="https://img.shields.io/badge/Java-111111?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%23-111111?style=for-the-badge&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-111111?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=java,cs,js&theme=dark" />
 
-**FRAMEWORKS & BACKEND**
+**02 — BACKEND & FRAMEWORKS**
 
-<img src="https://img.shields.io/badge/.NET-111111?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/ASP.NET_Core-111111?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/EF_Core-111111?style=for-the-badge&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/JDBC-111111?style=for-the-badge&logo=java&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" />
 
-**FRONTEND**
+**03 — FRONTEND**
 
-<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 
-**DATABASES**
+**04 — DATABASES**
 
-<img src="https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
 
-**TOOLS**
+**05 — DEVELOPMENT TOOLS**
 
-<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Eclipse-111111?style=for-the-badge&logo=eclipseide&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux&theme=dark" />
+
+<br/>
+
+<sub>Also exploring: JDBC · ADO.NET · LINQ · Entity Framework Core · SQL</sub>
 
 </td>
 </tr>
@@ -120,132 +116,201 @@ I enjoy building applications, working with databases and backend technologies, 
 
 ---
 
-<!-- ================================================== -->
-<!--                 LEARNING JOURNEY                    -->
-<!-- ================================================== -->
+<!-- ====================================================== -->
+<!--                    LEARNING PATH                       -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-## ◎ My Learning Journey
+## ⌁ THE LEARNING JOURNEY
 
-*Current Focus & Next Goals*
+*Current focus. Next milestones. Continuous improvement.*
 
 </div>
 
 ```mermaid
 flowchart LR
-    A["☕ Advanced Java<br/> & JDBC"] --> B["▤ SQL &<br/> Database Concepts"]
-    B --> C["⌘ Data Structures<br/> & Algorithms"]
-    C --> D["⚙ ASP.NET Core<br/> & EF Core"]
 
-    style A fill:#111111,stroke:#ffffff,color:#ffffff
-    style B fill:#111111,stroke:#ffffff,color:#ffffff
-    style C fill:#111111,stroke:#ffffff,color:#ffffff
-    style D fill:#111111,stroke:#ffffff,color:#ffffff
+    A["☕ ADVANCED JAVA<br/>OOP · Multithreading · JDBC"]
+
+    B["▤ DATABASES<br/>SQL · Joins · Transactions"]
+
+    C["⌘ DSA<br/>Problem Solving · Algorithms"]
+
+    D["⚙ .NET DEVELOPMENT<br/>ASP.NET Core · EF Core"]
+
+    A --> B --> C --> D
+
+    style A fill:#111111,stroke:#eeeeee,color:#ffffff
+    style B fill:#111111,stroke:#eeeeee,color:#ffffff
+    style C fill:#111111,stroke:#eeeeee,color:#ffffff
+    style D fill:#111111,stroke:#eeeeee,color:#ffffff
 ```
 
 <div align="center">
 
-| ☕ Advanced Java & JDBC | → | ▤ SQL & Database Concepts | → | ⌘ DSA | → | ⚙ ASP.NET Core & EF Core |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| CURRENT MISSION | LEARNING FOCUS |
+|:---:|:---|
+| ☕ Java | Advanced Java, JDBC, Multithreading |
+| ▤ SQL | Joins, Subqueries, Transactions |
+| ⌘ DSA | Arrays, Strings, Trees, Algorithms |
+| ⚙ .NET | ASP.NET Core, EF Core, LINQ |
 
 </div>
 
 ---
 
-<!-- ================================================== -->
-<!--                GITHUB DASHBOARD                     -->
-<!-- ================================================== -->
+<!-- ====================================================== -->
+<!--                  BACKEND ARCHITECTURE                  -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-## ▥ GitHub Dashboard
+## ⌘ HOW I SEE SOFTWARE
+
+*Understanding the flow behind an application*
+
+</div>
+
+```mermaid
+flowchart TD
+
+    U(["USER"]) --> F["FRONTEND<br/>React / HTML / CSS"]
+
+    F --> C["CONTROLLER<br/>HTTP Request"]
+
+    C --> S["SERVICE LAYER<br/>Business Logic"]
+
+    S --> R["REPOSITORY<br/>Data Access"]
+
+    R --> DB[("DATABASE<br/>MySQL / MongoDB")]
+
+    DB --> R
+    R --> S
+    S --> C
+    C --> F
+    F --> U
+
+    style U fill:#111111,stroke:#ffffff,color:#ffffff
+    style F fill:#111111,stroke:#ffffff,color:#ffffff
+    style C fill:#111111,stroke:#ffffff,color:#ffffff
+    style S fill:#111111,stroke:#ffffff,color:#ffffff
+    style R fill:#111111,stroke:#ffffff,color:#ffffff
+    style DB fill:#111111,stroke:#ffffff,color:#ffffff
+```
+
+---
+
+<!-- ====================================================== -->
+<!--                  DEVELOPER TERMINAL                    -->
+<!-- ====================================================== -->
+
+## ▣ DEVELOPER TERMINAL
+
+```bash
+╭──────────────────────────────────────────────────────╮
+│  RAHUL@DEVELOPER:~                                    │
+├──────────────────────────────────────────────────────┤
+│                                                      │
+│  $ whoami                                            │
+│  Software Engineer                                   │
+│                                                      │
+│  $ current_mode                                      │
+│  LEARNING + BUILDING                                 │
+│                                                      │
+│  $ favourite_language                                │
+│  Java                                                │
+│                                                      │
+│  $ debugging                                         │
+│  Turning errors into understanding                  │
+│                                                      │
+│  $ next_goal                                         │
+│  Become a better problem solver                      │
+│                                                      │
+╰──────────────────────────────────────────────────────╯
+```
+
+---
+
+<!-- ====================================================== -->
+<!--                    GITHUB ANALYTICS                    -->
+<!-- ====================================================== -->
+
+<div align="center">
+
+## ▥ GITHUB ANALYTICS
+
+*My coding activity, repository insights and language distribution.*
 
 </div>
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<div align="center">
+### GITHUB STATISTICS
 
-### ◈ GitHub Stats
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&rank_icon=github" width="100%" />
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&rank_icon=github&include_all_commits=true" width="100%"/>
 
 </td>
+<td width="50%" align="center" valign="top">
 
-<td width="33%" valign="top">
+### LANGUAGE DISTRIBUTION
 
-<div align="center">
-
-### ◫ Top Languages
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" width="100%" />
-
-</div>
-
-</td>
-
-<td width="34%" valign="top">
-
-<div align="center">
-
-### ◷ GitHub Streak
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="100%" />
-
-</div>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" width="100%"/>
 
 </td>
 </tr>
 </table>
 
----
-
-<!-- ================================================== -->
-<!--              CONTRIBUTION GRAPH                     -->
-<!-- ================================================== -->
-
 <div align="center">
 
-## ♧ Contribution Graph
+### CONTRIBUTION STREAK
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="75%"/>
 
 </div>
 
-<!--
-To enable the contribution snake:
-https://github.com/Platane/snk
+---
 
-Configure its GitHub Actions workflow to generate:
-output/github-contribution-grid-snake-dark.svg
+<!-- ====================================================== -->
+<!--                  CONTRIBUTION SNAKE                    -->
+<!-- ====================================================== -->
+
+<div align="center">
+
+## ♧ CONTRIBUTION ACTIVITY
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
+
+</div>
+
+<!-- Enable this image using the Platane/snk GitHub Actions workflow:
+     https://github.com/Platane/snk
 -->
 
 ---
 
-<!-- ================================================== -->
-<!--                    FOOTER                           -->
-<!-- ================================================== -->
+<!-- ====================================================== -->
+<!--                      FOOTER                            -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-```java
-while (alive) {
-    learn();
-    build();
-    improve();
-    repeat();
-}
-```
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:292929,100:000000&height=2&section=footer" width="100%"/>
 
-### `</> Keep Building. Keep Learning. Keep Growing.`
+<br/>
 
-☕ Thanks for visiting my GitHub!
+### `while (alive) { learn(); build(); improve(); repeat(); }`
 
-`[ Made with Java, curiosity & a few bugs ]`
+# `</> KEEP BUILDING. KEEP LEARNING.`
+
+*Thanks for visiting my GitHub profile.*
+
+**[ MADE WITH JAVA, CURIOSITY & A FEW BUGS ]**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:252525,100:000000&height=100&section=footer" width="100%"/>
 
 </div>
