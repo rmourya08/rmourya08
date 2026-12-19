@@ -1,139 +1,197 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=210&color=0:000000,50:202020,100:000000&text=public%20static%20void%20main(String%5B%5D%20args)&fontColor=FFFFFF&fontSize=30&fontAlignY=42&desc=%7B%20System.out.println(%22Hello%2C%20GitHub!%22)%3B%20%7D%20%20%7C%7C%20%20while(true)%20%7B%20code()%3B%20learn()%3B%20repeat()%3B%20%7D&descSize=14&descColor=CCCCCC&descAlignY=68" width="100%" />
+<!-- ===== JAVA DEVELOPER BANNER ===== -->
 
-### `software engineer in progress`
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,50:252525,100:000000&text=public%20static%20void%20main(String%5B%5D%20args)&fontColor=FFFFFF&fontSize=29&fontAlignY=40&desc=%7B%20System.out.println(%22Hello%2C%20GitHub!%22)%3B%20%7D%20%20%7C%7C%20%20while(true)%20%7B%20code()%3B%20learn()%3B%20build()%3B%20repeat()%3B%20%7D&descSize=14&descColor=DDDDDD&descAlignY=68" width="100%" />
 
-**I turn ☕ into code, bugs into lessons, and ideas into side projects.**
+# RAHUL
+### `> SOFTWARE ENGINEER`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-mourya-0047a3256)
-[![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+*Turning ideas into code, bugs into lessons, and learning into growth.*
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=222222&label=PROFILE+VIEWS)
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/rahul-mourya-0047a3256">
+<img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=flat-square&color=000000&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-## `> whoami`
+<table>
+<tr>
+<td width="42%" valign="top">
 
-```bash
-$ whoami
-Rahul
+## 👤 About Me
 
-$ echo $CURRENT_MODE
-LEARNING_MODE=ON
+I'm a Computer Engineering graduate currently pursuing CDAC, focused on software development.
 
-$ echo $PHILOSOPHY
-"First make it work. Then understand why. Then make it better."
-```
+I enjoy building applications, working with databases and backend technologies, and strengthening my problem-solving skills.
 
-- 💻 Interested in software development, backend systems, and problem solving.
-- 🧩 I enjoy figuring out why code works — and why it doesn't.
-- 🌱 Currently exploring Java, JDBC, SQL, .NET, and DSA.
-- 🛠️ This profile is my little corner for experiments, practice, and projects.
+- ☑ Build and explore real-world applications
+- ☑ Strengthen problem-solving (DSA)
+- ☑ Learn modern frameworks
+- ☑ Improve one commit at a time
 
-## `> tech-stack`
+</td>
+<td width="58%" valign="top">
 
-<p align="left">
-<img src="https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C%23-111111?style=flat-square&logo=csharp&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/.NET-111111?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/ASP.NET_Core-111111?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/Entity_Framework-111111?style=flat-square&logo=dotnet&logoColor=white" />
-<img src="https://img.shields.io/badge/JDBC-111111?style=flat-square&logo=oracle&logoColor=white" />
-<img src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white" />
-<img src="https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white" />
-</p>
+## 🧰 Tech Stack
 
-## `> currently.exe`
+**Languages**
 
-```java
-class LearningJourney {
+<img src="https://skillicons.dev/icons?i=java,cs,js" />
 
-    public static void main(String[] args) {
+**Backend & Frameworks**
 
-        String[] now = {
-            "Advanced Java & JDBC",
-            "Data Structures and Algorithms",
-            "SQL & Database Concepts",
-            "ASP.NET Core & Entity Framework Core"
-        };
+<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express" />
 
-        for (String topic : now) {
-            System.out.println("Learning: " + topic);
-        }
-    }
-}
-```
+**Frontend**
 
-## `> developer_status`
+<img src="https://skillicons.dev/icons?i=html,css,react" />
 
-| Status | Value |
-|---|---|
-| Current quest | Become a better software engineer |
-| Debugging level | `work in progress` |
-| Favourite superpower | Asking "why?" |
-| Bug policy | If it works, find out why |
-| Coffee dependency | `// not officially measured` |
+**Databases**
 
-## `> things_i_believe`
+<img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 
-```java
-while (!success) {
-    tryAgain();
-}
-```
+**Tools**
 
-- Good code is easier to understand than to explain.
-- Every error message is a clue.
-- Consistency beats occasional heroics.
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux" />
 
-## `> github_activity`
+</td>
+</tr>
+</table>
+
+---
+
+## 🎯 My Learning Journey
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888)
+*Current Focus & Next Goals*
 
 </div>
 
-## `> contribution_graph`
+```mermaid
+flowchart LR
+    A["☕ Advanced Java<br/> & JDBC"] --> B["🗄️ SQL &<br/> Database Concepts"]
+    B --> C["🧩 Data Structures<br/> & Algorithms"]
+    C --> D["⚙️ ASP.NET Core<br/> & EF Core"]
+
+    style A fill:#111,stroke:#fff,color:#fff
+    style B fill:#111,stroke:#fff,color:#fff
+    style C fill:#111,stroke:#fff,color:#fff
+    style D fill:#111,stroke:#fff,color:#fff
+```
+
+### Currently focusing on
+
+| Area | Topics |
+|---|---|
+| Java | OOP, Multithreading, JDBC |
+| Database | SQL, Joins, Transactions |
+| DSA | Problem-solving using Java |
+| .NET | ASP.NET Core, Entity Framework Core |
+| Backend | APIs, Database Connectivity |
+
+---
+
+## ⚙️ How I Think About Backend Development
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
+```mermaid
+flowchart TD
+    A["👤 USER"] --> B["🖥️ FRONTEND"]
+    B --> C["CONTROLLER / API"]
+    C --> D["SERVICE LAYER"]
+    D --> E["REPOSITORY"]
+    E --> F[("DATABASE")]
+    F --> E
+    E --> D
+    D --> C
+
+    style A fill:#111,stroke:#fff,color:#fff
+    style B fill:#111,stroke:#fff,color:#fff
+    style C fill:#111,stroke:#fff,color:#fff
+    style D fill:#111,stroke:#fff,color:#fff
+    style E fill:#111,stroke:#fff,color:#fff
+    style F fill:#111,stroke:#fff,color:#fff
+```
+
+</div>
+
+---
+
+## 📊 GitHub Dashboard
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### GitHub Stats
+
+<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF" width="100%"/>
+
+</td>
+<td width="50%" align="center">
+
+### Top Languages
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=CCCCCC" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+### GitHub Streak
+
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=000000&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="75%"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
 
 </div>
 
 <!--
-To enable the contribution snake, add the GitHub Actions workflow from:
+Contribution snake setup:
 https://github.com/Platane/snk
 
-The snake image will appear after the workflow runs successfully.
+Configure the GitHub Actions workflow to generate:
+output/github-contribution-grid-snake-dark.svg
 -->
 
 ---
 
 <div align="center">
 
-### `EOF`
+```java
+while (alive) {
+    learn();
+    build();
+    improve();
+    repeat();
+}
+```
 
-**Thanks for dropping by. Don't forget to commit your dreams.**
+# `</> Keep Building. Keep Learning. Keep Growing.`
 
-`[ made with curiosity & a few bugs ]`
+**Thanks for visiting my GitHub!**
+
+`[ Made with Java, curiosity & a few bugs ]`
 
 </div>
