@@ -1,316 +1,46 @@
+# 项目背景
 
-<!-- ====================================================== -->
-<!--                    HERO SECTION                        -->
-<!-- ====================================================== -->
+蘑菇街能有今天的快速发展，得益于开源软件群雄崛起的大环境背景，我们一直对开源社区怀有感恩之情，因此也一直希望能为开源社区贡献一份力量。
 
-<div align="center">
+2013年我们蘑菇街从社区导购华丽转身时尚电商平台，为解决千万妹子和时尚卖家的沟通问题，我们开发了自己的即时通讯软件。既然已经有了用户使用的IM，为什么我们自己公司内部沟通还要用第三方的呢？因此就有了TT(TeamTalk)的雏形，现在蘑菇街内部的在线沟通全部通过TT来完成。随着TT功能的逐渐完善，我们决定把TT开源来回馈开源社区，希望国内的中小企业都能用上开源、免费、好用的IM工具！
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:000000,45:171717,100:000000&text=RAHUL&fontColor=FFFFFF&fontSize=80&fontAlignY=38&desc=public%20static%20void%20main(String%5B%5D%20args)&descSize=20&descColor=DDDDDD&descAlignY=65&animation=fadeIn" />
+# 项目介绍
+* 名称：TeamTalk
+* 官网：http://tt.mogu.io/
+* 开源协议：[Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+* 定位：中小型企业用户，member >= 2
+* 特点：开源与产品并重
+* 功能：可靠的消息传递机制；支持文字、图片、语音等富文本信息；文件收发等	
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=FFFFFF&center=true&vCenter=true&width=700&lines=%3E+Software+Engineer+in+Progress;%3E+Turning+Ideas+Into+Code;%3E+Learning.+Building.+Debugging.;%3E+One+Commit+At+A+Time." alt="Developer typing animation" />
+# 项目框架
 
-<br/>
 
-*Turning ideas into code, bugs into lessons, and learning into growth.*
+麻雀虽小五脏俱全，本项目涉及到多个平台、多种语言，简单关系如下图：
+     
+![teamtalk架构图](http://s6.mogucdn.com/b7/pic/140921/7n6ih_ieygmzjsmiywezjwmmytambqhayde_514x551.jpg)
 
-<br/>
 
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=000000"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/rahul-mourya-0047a3256">
-<img src="https://img.shields.io/badge/LINKEDIN-FFFFFF?style=for-the-badge&logo=linkedin&logoColor=000000"/>
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=222222&label=PROFILE+VIEWS"/>
+#### 服务端：
+     
+CppServer：TTCppServer工程，包括IM消息服务器、http服务器、文件传输服务器、文件存储服务器、登陆服务器
+java DB Proxy：TTJavaServer工程，承载着后台消息存储、redis等接口
+PHP server：TTPhpServer工程，teamtalk后台配置页面
 
-</div>
+#### 客户端：
 
-<br/>
+- mac：TTMacClient工程，mac客户端工程
+- iOS：TTIOSClient工程，IOS客户端工程
+- Android：TTAndroidClient工程，android客户端工程
+- Windows：TTWinClient工程，windows客户端工程
 
----
+* 语言：c++、objective-c、java、php
+* 系统环境：Linux、Windows，Mac, iOS, Android
 
-<!-- ====================================================== -->
-<!--                  ABOUT + TECH STACK                    -->
-<!-- ====================================================== -->
+# 代码下载
+-[地址](https://github.com/mogujie/TeamTalk)
 
-<table>
-<tr>
-<td width="42%" valign="top">
+# 交流
 
-<h2>◉ ABOUT ME</h2>
-
-```java
-public class Rahul {
-
-    static String role =
-        "Software Engineer";
-
-    static String mindset =
-        "Always Learning";
-
-    public static void main(String[] args) {
-
-        System.out.println(
-            "Hello, World!"
-        );
-
-        while (true) {
-            learn();
-            build();
-            improve();
-        }
-    }
-}
-```
-
-I'm a Computer Engineering graduate currently pursuing CDAC, focused on software development.
-
-I enjoy understanding how applications work internally, solving problems, and exploring backend technologies.
-
-**My developer mindset**
-
-- Build real-world applications.
-- Understand concepts, not just syntax.
-- Improve problem-solving with DSA.
-- Learn something new every day.
-
-</td>
-
-<td width="58%" valign="top">
-
-<h2>◈ TECH STACK</h2>
-
-<sub> // Technologies I work with and explore </sub>
-
-<br/><br/>
-
-**01 — PROGRAMMING LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=java,cs,js&theme=dark" />
-
-**02 — BACKEND & FRAMEWORKS**
-
-<img src="https://skillicons.dev/icons?i=dotnet,nodejs,express&theme=dark" />
-
-**03 — FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
-
-**04 — DATABASES**
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" />
-
-**05 — DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,linux&theme=dark" />
-
-<br/>
-
-<sub>Also exploring: JDBC · ADO.NET · LINQ · Entity Framework Core · SQL</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-<!-- ====================================================== -->
-<!--                    LEARNING PATH                       -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-## ⌁ THE LEARNING JOURNEY
-
-*Current focus. Next milestones. Continuous improvement.*
-
-</div>
-
-```mermaid
-flowchart LR
-
-    A["☕ ADVANCED JAVA<br/>OOP · Multithreading · JDBC"]
-
-    B["▤ DATABASES<br/>SQL · Joins · Transactions"]
-
-    C["⌘ DSA<br/>Problem Solving · Algorithms"]
-
-    D["⚙ .NET DEVELOPMENT<br/>ASP.NET Core · EF Core"]
-
-    A --> B --> C --> D
-
-    style A fill:#111111,stroke:#eeeeee,color:#ffffff
-    style B fill:#111111,stroke:#eeeeee,color:#ffffff
-    style C fill:#111111,stroke:#eeeeee,color:#ffffff
-    style D fill:#111111,stroke:#eeeeee,color:#ffffff
-```
-
-<div align="center">
-
-| CURRENT MISSION | LEARNING FOCUS |
-|:---:|:---|
-| ☕ Java | Advanced Java, JDBC, Multithreading |
-| ▤ SQL | Joins, Subqueries, Transactions |
-| ⌘ DSA | Arrays, Strings, Trees, Algorithms |
-| ⚙ .NET | ASP.NET Core, EF Core, LINQ |
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!--                  BACKEND ARCHITECTURE                  -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-## ⌘ HOW I SEE SOFTWARE
-
-*Understanding the flow behind an application*
-
-</div>
-
-```mermaid
-flowchart TD
-
-    U(["USER"]) --> F["FRONTEND<br/>React / HTML / CSS"]
-
-    F --> C["CONTROLLER<br/>HTTP Request"]
-
-    C --> S["SERVICE LAYER<br/>Business Logic"]
-
-    S --> R["REPOSITORY<br/>Data Access"]
-
-    R --> DB[("DATABASE<br/>MySQL / MongoDB")]
-
-    DB --> R
-    R --> S
-    S --> C
-    C --> F
-    F --> U
-
-    style U fill:#111111,stroke:#ffffff,color:#ffffff
-    style F fill:#111111,stroke:#ffffff,color:#ffffff
-    style C fill:#111111,stroke:#ffffff,color:#ffffff
-    style S fill:#111111,stroke:#ffffff,color:#ffffff
-    style R fill:#111111,stroke:#ffffff,color:#ffffff
-    style DB fill:#111111,stroke:#ffffff,color:#ffffff
-```
-
----
-
-<!-- ====================================================== -->
-<!--                  DEVELOPER TERMINAL                    -->
-<!-- ====================================================== -->
-
-## ▣ DEVELOPER TERMINAL
-
-```bash
-╭──────────────────────────────────────────────────────╮
-│  RAHUL@DEVELOPER:~                                    │
-├──────────────────────────────────────────────────────┤
-│                                                      │
-│  $ whoami                                            │
-│  Software Engineer                                   │
-│                                                      │
-│  $ current_mode                                      │
-│  LEARNING + BUILDING                                 │
-│                                                      │
-│  $ favourite_language                                │
-│  Java                                                │
-│                                                      │
-│  $ debugging                                         │
-│  Turning errors into understanding                  │
-│                                                      │
-│  $ next_goal                                         │
-│  Become a better problem solver                      │
-│                                                      │
-╰──────────────────────────────────────────────────────╯
-```
-
----
-
-<!-- ====================================================== -->
-<!--                    GITHUB ANALYTICS                    -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-## ▥ GITHUB ANALYTICS
-
-*My coding activity, repository insights and language distribution.*
-
-</div>
-
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-
-### GITHUB STATISTICS
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC&icon_color=FFFFFF&rank_icon=github&include_all_commits=true" width="100%"/>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-### LANGUAGE DISTRIBUTION
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=CCCCCC" width="100%"/>
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-### CONTRIBUTION STREAK
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=CCCCCC&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" width="75%"/>
-
-</div>
-
----
-
-<!-- ====================================================== -->
-<!--                  CONTRIBUTION SNAKE                    -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-## ♧ CONTRIBUTION ACTIVITY
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution animation"/>
-
-</div>
-
-<!-- Enable this image using the Platane/snk GitHub Actions workflow:
-     https://github.com/Platane/snk
--->
-
----
-
-<!-- ====================================================== -->
-<!--                      FOOTER                            -->
-<!-- ====================================================== -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:292929,100:000000&height=2&section=footer" width="100%"/>
-
-<br/>
-
-### `while (alive) { learn(); build(); improve(); repeat(); }`
-
-# `</> KEEP BUILDING. KEEP LEARNING.`
-
-*Thanks for visiting my GitHub profile.*
-
-**[ MADE WITH JAVA, CURIOSITY & A FEW BUGS ]**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:252525,100:000000&height=100&section=footer" width="100%"/>
-
-</div>
+* qq交流群1：341273218(已满)
+* qq交流群2:437335108
+* 邮件交流：tt@mogujie.com
